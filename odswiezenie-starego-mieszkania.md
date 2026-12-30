@@ -13,7 +13,7 @@ Spis rzeczy do zrobienia. Kolejność prac ustalimy później, tak żeby częś�
 
 - [ ] Wymienić silikon pod prysznicem
 - [ ] Wymienić silikon przy zlewie
-- [ ] Wymienić cieknący kran
+- [ ] Wymienić cieknący kran przy zlewie
 
 ## Na koniec
 
